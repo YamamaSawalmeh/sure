@@ -39,7 +39,7 @@ class ZakatControllerTest < ActionDispatch::IntegrationTest
 
     get zakat_url
 
-    assert_select "#zakat_setup h2", text: I18n.t("zakat.show.setup_checklist.title")
+    assert_select "#zakat_setup h2", text: I18n.t("zakat.show.setup_checklist.title", locale: :ar)
   end
 
   test "renders for a user with no zakat settings yet" do
